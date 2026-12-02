@@ -11,7 +11,7 @@ void zadanie1() {
 	cout << static_cast<double>(a) / b << endl;
 		cout << static_cast<double>(a / b) << endl;
 		cout << endl;
-		cout << endl;
+		cout << endl; 
 }
 
 void zadanie2() {
